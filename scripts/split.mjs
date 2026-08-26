@@ -177,7 +177,7 @@ const firstBound = bounds.length ? bounds[0].line : raw.length;
 const homeBody = crossLink(raw.slice(0, firstBound).join('\n').trim().replace(/^#\s+.*\n+/, ''));
 fs.writeFileSync(
   path.join(DOCS, 'index.md'),
-  '---\ntitle: FDE 全球市场与全行业落地调研报告 (2026)\nlayout: doc\n---\n\n' + homeBody + '\n'
+  '---\ntitle: FDE-Wiki\nlayout: doc\n---\n\n' + homeBody + '\n'
 );
 
 // ---------- 逐页写出 ----------
