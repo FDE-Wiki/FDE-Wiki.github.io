@@ -1,6 +1,11 @@
 ---
 title: "第一篇 · 范式与市场全景"
 layout: doc
+description: "FDE 是什么、从哪里来（伊拉克战场 → 2026 AI 焦点）、全球市场多大、薪酬与人才缺口、头部公司模式（Palantir / OpenAI / Anthropic / …"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/part1"
 ---
 
 > FDE 是什么、从哪里来（伊拉克战场 → 2026 AI 焦点）、全球市场多大、薪酬与人才缺口、头部公司模式（Palantir / OpenAI / Anthropic / Databricks / IBM / 国内云），以及它与相邻岗位的区别。这是决策者建立认知的入口。

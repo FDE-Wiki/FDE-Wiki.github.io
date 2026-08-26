@@ -1,6 +1,11 @@
 ---
 title: "深度专题十九 FDE 职业发展与成长路径"
+description: "FDE （ Forward Deployed Engineer / 前沿部署工程师）是过去三年 AI 行业里增长最快、争议也最多的复合型岗位：2025 年 1—9 月，全球 …"
 tags: ["职业发展", "团队", "持续学习", "海外模式"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic19"
 ---
 
 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr>（<abbr class="term" title="借自军事术语,指把能力推到离问题最近的地方">Forward Deployed</abbr> Engineer / 前沿部署工程师）是过去三年 AI 行业里增长最快、争议也最多的复合型岗位：2025 年 1—9 月，全球 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 岗位招聘量同比增长超过 800%（来源：The New Stack）。它既不是纯研发工程师，也不是传统售前/交付，而是一类被业务结果直接衡量的"跨界翻译官"。这个岗位的天花板很高（OpenAI/Anthropic Principal 级别总包可突破 120 万美元），但同时风险也明显——它高度依赖现场、依赖人脉、依赖行业周期，且正面临 <abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 工具链的冲击。本专题把 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 的职业路径拆成五件事：阶梯、入口、横向、风险、长期跃迁，并配上可执行的年度提升清单。

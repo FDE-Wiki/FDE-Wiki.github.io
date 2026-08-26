@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十九 LLM 安全攻防实战"
+description: "传统应用安全的边界是\"代码与数据\",LLM 应用把这两者搅在一起:用户输入的\"自然语言\"既是数据又是潜在指令,模型权重是黑箱,工具调用让模型直接持有副作用。一个被 promp…"
 tags: ["安全合规", "Agent", "评估测试", "可观测性"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic39"
 ---
 
 ## 39.1 为什么 LLM 安全是 FDE 的新战场

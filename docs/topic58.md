@@ -1,6 +1,11 @@
 ---
 title: "深度专题五十八 FDE 的演示(Demo)与汇报艺术"
+description: "FDE 的工作链路可以粗略地拆成三段: 做出来、看得见、说得清 。绝大多数工程师默认第一段最难,但在真实的客户现场,真正决定一个项目能否签下来、能否续约、能否被客户自传播的,…"
 tags: ["演示汇报", "沟通", "项目交付", "客户成功"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic58"
 ---
 
 ## 8.58.1 为什么 Demo 与汇报决定 FDE 能否拿单/续约

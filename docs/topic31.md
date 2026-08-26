@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十一 FDE 的数据科学与统计基础"
+description: "FDE 不是数据科学家，但 FDE 若没有数据科学功底，就只能在客户的 BI 报表和算法同事的结论之间做\"翻译搬运工\"，永远拿不到对结果的话语权。本专题把一名合格 FDE 必…"
 tags: ["评估测试", "思维模型", "ROI", "金融"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic31"
 ---
 
 > <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 不是数据科学家，但 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 若没有数据科学功底，就只能在客户的 BI 报表和算法同事的结论之间做"翻译搬运工"，永远拿不到对结果的话语权。本专题把一名合格 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 必须内化的统计与评估素养压缩成可操作的清单。

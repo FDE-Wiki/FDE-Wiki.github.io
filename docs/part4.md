@@ -1,6 +1,11 @@
 ---
 title: "第四篇 · 能力、商业与未来"
 layout: doc
+description: "FDE 能力模型与培养体系、商业模式与 ROI 衡量、合规安全与数据治理（OWASP MCP / 等保 / 个保法 / 数安法）、未来 3—5 年趋势与组织变革。"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/part4"
 ---
 
 > FDE 能力模型与培养体系、商业模式与 ROI 衡量、合规安全与数据治理（OWASP MCP / 等保 / 个保法 / 数安法）、未来 3—5 年趋势与组织变革。

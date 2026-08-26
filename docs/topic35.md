@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十五 FDE 的知识管理与资产沉淀"
+description: "FDE 的业务模型有一个天然特征：项目是离散的、行业是横跨的、客户现场是异构的。一个 FDE 团队今年可能在做某银行的智能风控，明年转到某三甲医院的影像辅助诊断，后年又去做某…"
 tags: ["知识管理", "产品化", "团队", "RAG", "工具箱"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic35"
 ---
 
 ## 35.1 为什么知识沉淀是 FDE 团队的复利

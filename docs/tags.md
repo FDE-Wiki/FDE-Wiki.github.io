@@ -1,6 +1,11 @@
 ---
 title: 按标签浏览
 layout: doc
+description: "FDE-Wiki 全站标签云：按行业/技术/方法/技能/视角五大类浏览全部章节与 62 个深度专题。"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/tags"
 ---
 
 # 按标签浏览

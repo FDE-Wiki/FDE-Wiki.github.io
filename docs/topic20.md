@@ -1,6 +1,11 @@
 ---
 title: "深度专题二十 AI 系统可观测性与 SRE"
+description: "传统软件系统的 SRE 方法论（Google SRE 一书奠定的 SLI/SLO、错误预算、runbook、事故复盘体系）经过二十年沉淀已相当成熟。但当被运维的对象从\"确定性…"
 tags: ["可观测性", "MLOps", "性能调优", "成本容量"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic20"
 ---
 
 传统软件系统的 SRE 方法论（Google SRE 一书奠定的 SLI/SLO、错误预算、runbook、事故复盘体系）经过二十年沉淀已相当成熟。但当被运维的对象从"确定性函数"变成"概率性语言模型"时，这套方法论必须被重新校准：同样的指标名（延迟、错误率、吞吐）含义发生了漂移，还必须新增一整层"语义层"指标（幻觉率、拒答率、上下文召回率）。本专题站在 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr>/<abbr class="term" title="前沿部署软件工程师;Palantir 体系里的 Delta,写生产代码">FDSE</abbr> 驻场视角，回答两个问题：AI 系统的可观测性到底要观测什么，以及如何把 SRE 实践真正落到一个跑着 <abbr class="term" title="检索增强生成">RAG</abbr> + 工具调用 + 多模型的线上系统里。

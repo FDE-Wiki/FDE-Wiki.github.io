@@ -1,5 +1,10 @@
 ---
 title: "附录"
+description: "术语 全称/含义 说明 --- --- --- FDE Forward Deployed Engineer 前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负…"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/appendix"
 ---
 
 ## 附录 A 术语表

@@ -1,6 +1,11 @@
 ---
 title: "第二篇 · 工作方法论与最新工作方式"
 layout: doc
+description: "Echo-Delta-Dev 三角编队、Discovery-first 与 CDEF 四阶段方法论、AI Agent 时代的人机混合作战单元与 MCP、驻场工程化技术栈（LL…"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/part2"
 ---
 
 > Echo-Delta-Dev 三角编队、Discovery-first 与 CDEF 四阶段方法论、AI Agent 时代的人机混合作战单元与 MCP、驻场工程化技术栈（LLM/RAG/Agent/推理/可观测）、交付节奏与现场生存。管理者和执行者的方法论主线。

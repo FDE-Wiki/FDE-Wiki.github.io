@@ -1,6 +1,11 @@
 ---
 title: "深度专题十七 多 Agent 编排代码级实战"
+description: "当单 Agent 跑通一个 demo 之后，下一个真正的工程难题是：怎么把多个 Agent 串成一条可控、可观测、可中断、可回滚的流水线。本专题不谈概念图，全部以可运行代码呈…"
 tags: ["Agent", "应用架构", "可观测性", "MLOps"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic17"
 ---
 
 > 当单 <abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 跑通一个 demo 之后，下一个真正的工程难题是：怎么把多个 <abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 串成一条可控、可观测、可中断、可回滚的流水线。本专题不谈概念图，全部以可运行代码呈现：从 LangGraph 的最小骨架，到三 <abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 协作、<abbr class="term" title="人在回路;关键节点人介入">HITL</abbr> 中断恢复、CrewAI 角色编排、<abbr class="term" title="Anthropic 提出的 Agent 工具接口标准">MCP</abbr> 工具暴露、状态契约、护栏与可观测，最后给框架选型对照表。

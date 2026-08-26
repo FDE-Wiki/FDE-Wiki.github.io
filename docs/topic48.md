@@ -1,6 +1,11 @@
 ---
 title: "深度专题四十八 AI 项目的组织变革管理"
+description: "麦肯锡、BCG、Gartner 在 2023—2026 年的多份企业 AI 调研里反复出现一个高度一致的数字:已经投入生产的 AI 项目中,约 60%—70% 未能实现预期的…"
 tags: ["组织变革", "项目交付", "沟通"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic48"
 ---
 
 ## 48.1 为什么 70% 的 AI 项目失败是组织问题,不是技术问题

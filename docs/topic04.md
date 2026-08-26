@@ -1,6 +1,11 @@
 ---
 title: "深度专题四 Prompt 工程与认知重置:从\"咒语\"到工程"
+description: "专题定位 :Prompt 工程被低估为\"写咒语\",但 2026 的 Prompt 工程已是一门有方法、有模式、有版本管理、有评估的工程学科。本专题讲 FDE 如何把 prom…"
 tags: ["Prompt工程", "评估测试", "安全合规"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic04"
 ---
 
 > **专题定位**:Prompt 工程被低估为"写咒语",但 2026 的 Prompt 工程已是一门有方法、有模式、有版本管理、有评估的工程学科。本专题讲 FDE 如何把 prompt 当代码一样工程化管理。

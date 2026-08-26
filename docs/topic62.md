@@ -1,6 +1,11 @@
 ---
 title: "深度专题六十二 大模型应用的可解释性与因果"
+description: "可解释性（Explainability / Interpretability）在 2024 年之前还常被视为\"锦上添花\"的工程点缀;到 2026 年,它已是 AI 落地不可绕…"
 tags: ["可解释性", "RAG", "Agent", "安全合规", "评估测试"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic62"
 ---
 
 ## 62.1 为什么可解释性是 AI 落地的硬要求

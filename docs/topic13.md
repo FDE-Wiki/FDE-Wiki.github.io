@@ -1,6 +1,11 @@
 ---
 title: "深度专题十三 Prompt 工程模板库实战"
+description: "把 prompt 当代码,不当灵感。本专题给出可直接照抄的工业级模板,每个都标注设计要点与常见坑。"
 tags: ["Prompt工程", "RAG", "Agent", "安全合规"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic13"
 ---
 
 > 把 prompt 当代码,不当灵感。本专题给出可直接照抄的工业级模板,每个都标注设计要点与常见坑。

@@ -1,6 +1,11 @@
 ---
 title: 公司与案例
 layout: doc
+description: "FDE-Wiki 公司与案例索引：Palantir、OpenAI、Anthropic、Databricks 等头部公司及国内云厂商在报告中的全部章节入口。"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/companies"
 ---
 
 # 公司与案例索引

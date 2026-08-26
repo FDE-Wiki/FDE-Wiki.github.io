@@ -1,6 +1,11 @@
 ---
 title: "深度专题四十 FDE 的产品化思维"
+description: "FDE （前沿部署工程师）的原生工作单位是\"项目\"。一个客户、一个场景、一段时间的代码与配置，构成了 FDE 最熟悉的交付物。但如果 FDE 永远停留在\"项目交付者\"的位置，…"
 tags: ["产品化", "知识管理", "ROI", "组织变革"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic40"
 ---
 
 ## 40.1 为什么 FDE 必须长出"产品思维"

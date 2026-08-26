@@ -1,6 +1,11 @@
 ---
 title: "深度专题七 技术选型决策工程:七步法与决策树"
+description: "专题定位 :FDE 在 Design 阶段最频繁的决策就是\"选什么\"。本专题把技术选型从\"凭感觉\"变成\"七步法 + 决策树\"的工程化过程,覆盖模型、RAG、Agent、向量库…"
 tags: ["LLM选型", "RAG", "Agent", "思维模型", "中国市场"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic07"
 ---
 
 > **专题定位**:FDE 在 Design 阶段最频繁的决策就是"选什么"。本专题把技术选型从"凭感觉"变成"七步法 + 决策树"的工程化过程,覆盖模型、RAG、Agent、向量库、推理、部署的选型逻辑。

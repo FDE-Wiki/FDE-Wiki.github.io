@@ -1,6 +1,11 @@
 ---
 title: "深度专题五十四 AI 系统的容量规划与成本建模"
+description: "在 FDE （前沿部署工程师）的真实交付现场，最常被客户追问的两个问题是：\"这套 AI 系统到底要花多少钱？\"和\"峰值来了扛不扛得住？\"这两个问题本质上是同一个问题——容量规…"
 tags: ["成本容量", "推理优化", "性能调优", "Agent"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic54"
 ---
 
 ## 54.1 为什么容量规划是 FDE 的必备能力

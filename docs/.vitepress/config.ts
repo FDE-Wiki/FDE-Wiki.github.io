@@ -42,12 +42,43 @@ function cjkProcessTerm(term) {
 export default defineConfig({
   base,
   title: 'FDE-Wiki',
-  description: 'FDE-Wiki',
+  description: 'FDE（前沿部署工程师）全球市场与全行业落地调研报告（2026）：Palantir / OpenAI / Anthropic 等头部公司模式拆解、Echo-Delta-Dev 工作方法论、62 个行业落地深度专题与薪酬人才数据。',
   lang: 'zh-CN',
   cleanUrls: true,
   ignoreDeadLinks: true,
   lastUpdated: false,
-  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    // 基础 SEO（canonical 由 split.mjs 逐页 frontmatter 生成，这里不设全局 canonical，避免每页出现两个冲突标签）
+    ['meta', { name: 'keywords', content: 'FDE,前沿部署工程师,Forward Deployed Engineer,Palantir,OpenAI,Anthropic,AI Agent,行业落地,调研报告,2026' }],
+    ['meta', { name: 'robots', content: 'index,follow' }],
+    ['meta', { name: 'author', content: 'FDE-Wiki' }],
+    // 站长平台验证（在百度搜索资源平台 / 搜狗站长平台 / 360 站长平台取得验证码后替换占位符即可生效）
+    ['meta', { name: 'baidu-site-verification', content: '在此粘贴百度验证码' }],
+    ['meta', { name: 'sogou_site_verification', content: '在此粘贴搜狗验证码' }],
+    ['meta', { name: '360-site-verification', content: '在此粘贴360验证码' }],
+    // Open Graph / Twitter 分享卡片
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'FDE-Wiki' }],
+    ['meta', { property: 'og:title', content: 'FDE-Wiki' }],
+    ['meta', { property: 'og:description', content: 'FDE（前沿部署工程师）全球市场与全行业落地调研报告（2026）：头部公司模式拆解、工作方法论、62 个行业落地专题。' }],
+    ['meta', { property: 'og:url', content: 'https://fde-wiki.github.io/' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
+    ['meta', { name: 'twitter:card', content: 'summary' }],
+    ['meta', { name: 'twitter:title', content: 'FDE-Wiki' }],
+    ['meta', { name: 'twitter:description', content: 'FDE（前沿部署工程师）全球市场与全行业落地调研报告（2026）。' }],
+    // 结构化数据：WebSite
+    ['script', { type: 'application/ld+json', innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'FDE-Wiki',
+      alternateName: 'FDE 前沿部署工程师全球市场与全行业落地调研报告',
+      url: 'https://fde-wiki.github.io/',
+      description: 'FDE（前沿部署工程师）全球市场与全行业落地调研报告（2026）。',
+      inLanguage: 'zh-CN',
+      publisher: { '@type': 'Organization', name: 'FDE-Wiki' }
+    }) }],
+  ],
 
   vite: {
     optimizeDeps: {

@@ -1,6 +1,11 @@
 ---
 title: "深度专题四十五 FDE 的底层思维模型"
+description: "把一个 FDE 放进一个陌生的客户现场,三个月后他能交付一个被业务方真实使用的系统,而另一个背景更资深、技术栈更全的人,三个月后只交出一份漂亮的 PPT 和一个跑不通的 de…"
 tags: ["思维模型", "项目交付", "持续学习"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic45"
 ---
 
 ## 引子:决定 FDE 上限的不是技术,是底层思维

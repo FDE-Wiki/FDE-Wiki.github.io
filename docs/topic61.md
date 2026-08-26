@@ -1,6 +1,11 @@
 ---
 title: "深度专题六十一 FDE 的跨职能协作"
+description: "FDE 这个角色被反复定义为\"跨界翻译官\"——把客户业务语言、AI 技 术语 言、商业合同语言在同一个现场翻译成可交付的结果。但翻译官天然不可能是孤立岗位。 CDEF 方法论…"
 tags: ["跨职能", "沟通", "项目交付", "案例研究"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic61"
 ---
 
 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 这个角色被反复定义为"跨界翻译官"——把客户业务语言、AI 技<abbr class="term" title="说明">术语</abbr>言、商业合同语言在同一个现场翻译成可交付的结果。但翻译官天然不可能是孤立岗位。<abbr class="term" title="FDE 四阶段方法论">CDEF</abbr> 方法论里，Context 勘探要拉通客户的业务方与 IT，Design 设计要过产品与合规两道关，Engineer 工程要与平台和数据团队共建，Feedback 反馈要反哺产品、对接客户成功、对接销售扩展。一个 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 在 12 周项目里，真正独自对着电脑写代码的时间往往不到 30%，剩下 70% 都是在与至少七八个角色打交道。本专题把 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 的跨职能协作拆成八个接口 + 一组元机制，每个接口都给出现实里真实存在的协作模式、典型摩擦和解法，而不是抽象的"加强沟通"。

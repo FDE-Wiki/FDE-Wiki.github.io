@@ -1,6 +1,11 @@
 ---
 title: "深度专题三 评估驱动开发(Eval-Driven Development)"
+description: "专题定位 :2026 年 LLM 工程的最大共识是\"评估前移\"——不再等上线才知道效果,而是把评估嵌入开发全循环。本专题讲 FDE 如何搭一套能持续度量、驱动迭代的评估体系。"
 tags: ["评估测试", "MLOps", "系统测试"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic03"
 ---
 
 > **专题定位**:2026 年 LLM 工程的最大共识是"评估前移"——不再等上线才知道效果,而是把评估嵌入开发全循环。本专题讲 FDE 如何搭一套能持续度量、驱动迭代的评估体系。

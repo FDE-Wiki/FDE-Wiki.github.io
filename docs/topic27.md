@@ -1,6 +1,11 @@
 ---
 title: "深度专题二十七 沙盘演练与 FDE 培养设计"
+description: "一句话定义：沙盘演练（simulation / tabletop drill）是把一个\"真实但被冻结\"的客户现场——业务背景、数据资产、组织政治、预算与时间约束——装进一个可…"
 tags: ["沙盘培养", "团队", "项目交付", "思维模型"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic27"
 ---
 
 > 一句话定义：沙盘演练（simulation / tabletop drill）是把一个"真实但被冻结"的客户现场——业务背景、数据资产、组织政治、预算与时间约束——装进一个可控的训练舱，让 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 学员在 5–7 天内走完一次完整的 <abbr class="term" title="FDE 四阶段方法论">CDEF</abbr> 闭环（Context 勘探 → Design 设计 → Engineer 工程 → Feedback 反馈），用低成本的失败换取高价值的肌肉记忆。它的核心矛盾不是"演得像不像"，而是"复盘够不够狠"——一场没有结构化复盘的沙盘，价值等同于一次团建。

@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十三 FDE 的云原生与基础设施"
+description: "一句话定位： FDE 把 AI 系统塞进客户机房的那一刻，\"模型好不好\"就退居二线，\"GPU 调度得动不动、Pod 起得来不起来、向量库撑不撑得住\"才决定项目能不能活。云原生…"
 tags: ["云原生", "推理优化", "可观测性", "成本容量", "安全合规"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic33"
 ---
 
 > 一句话定位：<abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 把 AI 系统塞进客户机房的那一刻，"模型好不好"就退居二线，"GPU 调度得动不动、Pod 起得来不起来、向量库撑不撑得住"才决定项目能不能活。云原生与基础设施是 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 在 Engineer 阶段绕不开的硬骨头，也是国产化/<abbr class="term" title="中国国产化替代">信创</abbr>浪潮下最容易被客户"卡脖子"的环节。本专题把传统应用基础设施与 AI 基础设施的差异、容器编排、GPU 共享、服务治理、可观测、<abbr class="term" title="中国国产化替代">信创</abbr>替代、私有化权衡一次讲透，并落到 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 在客户机房的真实困境。

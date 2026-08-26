@@ -1,6 +1,11 @@
 ---
 title: "深度专题十五 Agent 行业应用深度案例集"
+description: "本专题不谈\"AI 改变世界\"的口号，只回答一个问题：在一个具体行业的真实业务现场， Agent 到底长什么样、怎么分工、怎么衡量、怎么回本。每个行业都按\"业务痛点 → Age…"
 tags: ["Agent", "ROI", "案例研究", "应用架构", "行业大模型"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic15"
 ---
 
 > 本专题不谈"AI 改变世界"的口号，只回答一个问题：在一个具体行业的真实业务现场，<abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 到底长什么样、怎么分工、怎么衡量、怎么回本。每个行业都按"业务痛点 → <abbr class="term" title="能自主多步调用工具完成任务的 AI">Agent</abbr> 架构（人机分工 / 工具链 / <abbr class="term" title="Anthropic 提出的 Agent 工具接口标准">MCP</abbr> / <abbr class="term" title="人在回路;关键节点人介入">HITL</abbr>）→ 关键指标 → ROI"四段式拆解，并标注信息来源。凡公开可核证的数字均给出出处，无法核证的设计参数会显式说明。

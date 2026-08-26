@@ -1,6 +1,11 @@
 ---
 title: "深度专题一 RAG 进阶与上下文工程实战"
+description: "专题定位 :RAG 是企业 AI 系统的\"知识地基\",也是 FDCE(前沿部署上下文工程)的核心实现。本专题把 RAG 从\"能跑\"讲到\"跑得好、跑得稳\",覆盖分块、嵌入、检索…"
 tags: ["RAG", "知识图谱", "数据工程", "评估测试"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic01"
 ---
 
 > **专题定位**:RAG 是企业 AI 系统的"知识地基",也是 FDCE(前沿部署上下文工程)的核心实现。本专题把 RAG 从"能跑"讲到"跑得好、跑得稳",覆盖分块、嵌入、检索、重排、查询改写、GraphRAG、Agentic RAG、评估与工程化的全部实战细节。

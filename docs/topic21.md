@@ -1,6 +1,11 @@
 ---
 title: "深度专题二十一 知识图谱与 GraphRAG 深度实战"
+description: "一句话定位:向量 RAG 回答\"哪段话和问题最像\",Graph RAG 回答\"这些实体之间到底有什么关系、整份资料讲了什么\"。前者是语义检索,后者是结构化推理。"
 tags: ["知识图谱", "RAG", "可解释性", "案例研究"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic21"
 ---
 
 > 一句话定位:向量 <abbr class="term" title="检索增强生成">RAG</abbr> 回答"哪段话和问题最像",Graph<abbr class="term" title="检索增强生成">RAG</abbr> 回答"这些实体之间到底有什么关系、整份资料讲了什么"。前者是语义检索,后者是结构化推理。

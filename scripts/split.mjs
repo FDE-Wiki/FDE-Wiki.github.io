@@ -164,10 +164,39 @@ if (fs.existsSync(TAGS_FILE)) {
 }
 const slugTitle = {};
 
-const matter = (title, slug) => {
+// ---------- SEO：站点根 + 描述提取 ----------
+const SITE = 'https://fde-wiki.github.io';
+// 取正文首个非空自然段，剥掉 markdown 语法与 <abbr> 等内联 HTML，截断成适合 SERP 的中文描述。
+const seoClean = (s) =>
+  s.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+   .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+   .replace(/<[^>]+>/g, ' ')
+   .replace(/[#>*_`~|]/g, ' ')
+   .replace(/\s+/g, ' ')
+   .trim();
+const describe = (text, max = 88) => {
+  const para = String(text)
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/^#{1,6}.*$/gm, ' ')
+    .split(/\n{2,}/)
+    .map(seoClean)
+    .find((s) => s.length >= 15);
+  if (!para) return '';
+  return para.length > max ? para.slice(0, max - 1) + '…' : para;
+};
+// canonical <link> 的 frontmatter head 段（统一指向根站点，规避两站同内容被搜索引擎视为重复页）
+const canonicalHead = (slug) =>
+  'head:\n' +
+  '  - - link\n' +
+  '    - rel: canonical\n' +
+  '      href: "' + SITE + (slug ? '/' + slug : '/') + '"\n';
+
+const matter = (title, slug, desc) => {
   const tags = (slug && tagsMap[slug]) || null;
   const out = ['---', 'title: ' + JSON.stringify(title)];
+  if (desc) out.push('description: ' + JSON.stringify(describe(desc)));
   if (tags && tags.length) out.push('tags: [' + tags.map((t) => JSON.stringify(t)).join(', ') + ']');
+  out.push('head:', '  - - link', '    - rel: canonical', '      href: "' + SITE + (slug ? '/' + slug : '/') + '"');
   out.push('---', '');
   return out.join('\n') + '\n';
 };
@@ -175,9 +204,10 @@ const matter = (title, slug) => {
 // ---------- 首页 ----------
 const firstBound = bounds.length ? bounds[0].line : raw.length;
 const homeBody = crossLink(raw.slice(0, firstBound).join('\n').trim().replace(/^#\s+.*\n+/, ''));
+const homeDesc = describe(homeBody) || 'FDE（前沿部署工程师）全球市场与全行业落地调研报告（2026）：从伊拉克战场到 2026 AI 焦点，覆盖 62 个行业落地深度专题。';
 fs.writeFileSync(
   path.join(DOCS, 'index.md'),
-  '---\ntitle: FDE-Wiki\nlayout: doc\n---\n\n' + homeBody + '\n'
+  '---\ntitle: FDE-Wiki\nlayout: doc\ndescription: ' + JSON.stringify(homeDesc) + '\n' + canonicalHead('') + '---\n\n' + homeBody + '\n'
 );
 
 // ---------- 逐页写出 ----------
@@ -203,7 +233,7 @@ for (const p of pages) {
   let slug;
   if (p.kind === 'chapter') {
     slug = 'ch' + pad(p.num);
-    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title, slug) + body + '\n');
+    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title, slug, body) + body + '\n');
     slugTitle[slug] = p.title;
     if (p.part) {
       if (!partGroups.has(p.part)) partGroups.set(p.part, { items: [], order: partGroups.size });
@@ -212,14 +242,14 @@ for (const p of pages) {
   } else if (p.kind === 'topic') {
     topicCount++;
     slug = 'topic' + pad(topicCount);
-    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title, slug) + body + '\n');
+    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title, slug, body) + body + '\n');
     slugTitle[slug] = p.title;
     topicItems.push({ text: p.title, link: '/' + slug });
     const cat = TECH.has(topicCount) ? 'tech' : (METHOD.has(topicCount) ? 'method' : 'skill');
     topicBuckets[cat].items.push({ text: p.title, link: '/' + slug });
   } else if (p.kind === 'appendix') {
     slug = 'appendix';
-    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title || '附录', slug) + body + '\n');
+    fs.writeFileSync(path.join(DOCS, slug + '.md'), matter(p.title || '附录', slug, body) + body + '\n');
     slugTitle[slug] = p.title || '附录';
     appendixLink = '/' + slug;
   }
@@ -274,7 +304,7 @@ for (const [tag, items] of tagIndex) byCat[catOf(tag)].push([tag, items]);
 for (const cat of CAT_ORDER) byCat[cat].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh'));
 
 const totalTags = tagIndex.size;
-let tagsMd = '---\ntitle: 按标签浏览\nlayout: doc\n---\n\n# 按标签浏览\n\n> 共 ' + totalTags + ' 个标签,覆盖 ' + Object.keys(tagsMap).length + ' 个页面。点击徽章直达该标签内容。\n\n';
+let tagsMd = '---\ntitle: 按标签浏览\nlayout: doc\ndescription: ' + JSON.stringify('FDE-Wiki 全站标签云：按行业/技术/方法/技能/视角五大类浏览全部章节与 62 个深度专题。') + '\n' + canonicalHead('tags') + '---\n\n# 按标签浏览\n\n> 共 ' + totalTags + ' 个标签,覆盖 ' + Object.keys(tagsMap).length + ' 个页面。点击徽章直达该标签内容。\n\n';
 if (!totalTags) {
   tagsMd += '_（暂无标签。运行标签 workflow 生成 docs/.meta/tags.json 后重跑 npm run split。）_\n';
 } else {
@@ -305,7 +335,7 @@ fs.writeFileSync(path.join(DOCS, 'tags.md'), tagsMd);
 const sortedCompanies = [...companyIndex.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh'));
 // 公司分类:含中文=国内厂商(cn),否则=海外大厂(global),徽章双色区分
 const companyCat = (c) => /[一-鿿]/.test(c) ? 'cn' : 'global';
-let companiesMd = '---\ntitle: 公司与案例\nlayout: doc\n---\n\n# 公司与案例索引\n\n> ' + sortedCompanies.length + ' 家公司在报告中被提及,点击徽章直达该公司相关章节/专题。\n\n';
+let companiesMd = '---\ntitle: 公司与案例\nlayout: doc\ndescription: ' + JSON.stringify('FDE-Wiki 公司与案例索引：Palantir、OpenAI、Anthropic、Databricks 等头部公司及国内云厂商在报告中的全部章节入口。') + '\n' + canonicalHead('companies') + '---\n\n# 公司与案例索引\n\n> ' + sortedCompanies.length + ' 家公司在报告中被提及,点击徽章直达该公司相关章节/专题。\n\n';
 // 公司云:彩色徽章,点击跳同页公司分组锚点(对称于 /tags 的标签云;slug 复用 slugifyTag 保证锚点一致)
 companiesMd += '## 公司云\n\n<div class="company-cloud">\n';
 for (const [company, items] of sortedCompanies) {
@@ -325,7 +355,7 @@ for (let idx = 0; idx < orderedParts.length; idx++) {
   const [partTitle, g] = orderedParts[idx];
   const pslug = 'part' + (idx + 1);
   const intro = PART_INTRO[idx];
-  let pmd = '---\ntitle: ' + JSON.stringify(partTitle) + '\nlayout: doc\n---\n\n';
+  let pmd = '---\ntitle: ' + JSON.stringify(partTitle) + '\nlayout: doc\ndescription: ' + JSON.stringify(describe((intro && intro.desc) || partTitle)) + '\n' + canonicalHead(pslug) + '---\n\n';
   pmd += '> ' + (intro ? intro.desc : partTitle) + '\n\n## 本篇章节\n\n';
   for (const it of g.items) pmd += '- [' + it.text + '](' + it.link + ')\n';
   pmd += '\n';
@@ -384,6 +414,19 @@ fs.writeFileSync(
   'export const nav = ' + JSON.stringify(nav, null, 2) + ';\n\n' +
   'export const readOrder = ' + JSON.stringify(readOrder) + ';\n\n' +
   'export const pageMeta = ' + JSON.stringify(pageMeta) + ';\n'
+);
+
+// ---------- SEO：sitemap.xml + robots.txt（写入 docs/public，随构建发布到站点根）----------
+const urlset = readOrder.map((slug) =>
+  '  <url><loc>' + SITE + (slug ? '/' + slug : '/') + '</loc><changefreq>weekly</changefreq></url>'
+).join('\n');
+fs.writeFileSync(
+  path.join(DOCS, 'public/sitemap.xml'),
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urlset + '\n</urlset>\n'
+);
+fs.writeFileSync(
+  path.join(DOCS, 'public/robots.txt'),
+  'User-agent: *\nAllow: /\n\n# 百度 / 搜狗 / 360 通用站点地图\nSitemap: ' + SITE + '/sitemap.xml\n'
 );
 
 // ---------- 汇总 ----------

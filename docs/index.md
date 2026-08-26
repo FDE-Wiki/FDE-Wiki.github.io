@@ -1,6 +1,11 @@
 ---
 title: FDE-Wiki
 layout: doc
+description: "报告定位 本报告系统调研 2025—2026 年全球 FDE(Forward Deployed Engineer,前沿部署工程师) 这一新兴角色的 最新工作方式与方法 ,并覆…"
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/"
 ---
 
 > **报告定位**

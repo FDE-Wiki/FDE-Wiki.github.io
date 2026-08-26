@@ -1,6 +1,11 @@
 ---
 title: "深度专题二十九 海外 FDE 模式运营深度"
+description: "海外的 FDE 不是一个岗位，是一套把模型/平台\"塞进客户真实业务流\"的运营系统。本章拆解 Palantir、OpenAI DeployCo 、Anthropic Appli…"
 tags: ["海外模式", "产品化", "团队", "项目交付"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic29"
 ---
 
 > 海外的 <abbr class="term" title="前沿部署工程师;把 AI/数据系统部署到客户真实环境并对业务结果负责">FDE</abbr> 不是一个岗位，是一套把模型/平台"塞进客户真实业务流"的运营系统。本章拆解 Palantir、OpenAI <abbr class="term" title="OpenAI 的交付公司">DeployCo</abbr>、Anthropic Applied AI、Databricks/Snowflake、IBM <abbr class="term" title="借自军事术语,指把能力推到离问题最近的地方">Forward Deployed</abbr> Units、Salesforce <abbr class="term" title="Salesforce 的 AI Agent 平台">Agentforce</abbr> 六家代表厂商的运营细节，看清楚"卖驻场"这件事如何被产品化、被规模化、被定价。

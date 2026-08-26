@@ -1,6 +1,11 @@
 ---
 title: "深度专题十二 FDE 团队组建与组织设计"
+description: "在很多外行叙事里, FDE 被想象成一个\"特种兵\"——一个人扛着 Palantir 的 Foundry、写 Python、跟客户业务方喝酒、还能在凌晨改 PPT。这是被严重美…"
 tags: ["团队", "组织变革", "职业发展", "海外模式"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic12"
 ---
 
 ## 12.1 为什么 FDE 必须组队,而不是单打独斗

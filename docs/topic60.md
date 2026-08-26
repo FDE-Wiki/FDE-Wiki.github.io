@@ -1,6 +1,11 @@
 ---
 title: "深度专题六十 FDE 的知识转移与培训体系"
+description: "很多 FDE 项目失败,不是因为技术没做出来,而是因为 FDE 撤场后客户用不起来。一个典型的失败链是: FDE 团队驻场三个月,系统跑通了,模型上线了,数据看板也搭好了,大…"
 tags: ["知识管理", "沙盘培养", "项目交付", "客户成功"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic60"
 ---
 
 ## 60.1 为什么知识转移是 FDE 交付的"最后一公里"

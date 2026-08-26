@@ -1,6 +1,11 @@
 ---
 title: "深度专题五十三 FDE 案例研究方法论"
+description: "很多人把\"案例研究\"理解为售前材料里的客户 logo 墙,这是最大的误解。对 FDE 而言,案例研究是一种 结构化的知识生产方法 :它把一次散落的现场经验,提炼成可被组织反复…"
 tags: ["案例研究", "知识管理", "项目交付", "售前招投标"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic53"
 ---
 
 ## 53.1 为什么 FDE 必须会做案例研究

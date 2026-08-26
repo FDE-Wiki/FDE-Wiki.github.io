@@ -1,6 +1,11 @@
 ---
 title: "深度专题八 跨行业踩坑总集与防坑 Checklist"
+description: "专题定位 :FDE 的成长,一半靠方法论,一半靠踩过的坑。本专题汇总金融、医疗、制造、政务、Agent、RAG、部署的典型踩坑,以及一份可照用的防坑 Checklist。"
 tags: ["金融", "医疗", "制造", "政务", "案例研究"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic08"
 ---
 
 > **专题定位**:FDE 的成长,一半靠方法论,一半靠踩过的坑。本专题汇总金融、医疗、制造、政务、Agent、RAG、部署的典型踩坑,以及一份可照用的防坑 Checklist。

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 百度 / 搜狗 / 360 通用站点地图
+Sitemap: https://fde-wiki.github.io/sitemap.xml

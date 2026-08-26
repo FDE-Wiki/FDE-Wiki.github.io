@@ -1,6 +1,11 @@
 ---
 title: "深度专题十四 LLM 选型与微调实战(LoRA/QLoRA/DPO)"
+description: "微调(fine-tuning)是 FDE 在客户现场最容易\"踩过头\"的环节。许多团队第一次拿到私有数据就上 LoRA,两周后模型回答风格对、但事实错;或者一上来就全参微调 7…"
 tags: ["模型微调", "LLM选型", "RAG", "数据工程", "中国市场"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic14"
 ---
 
 微调(fine-tuning)是 FDE 在客户现场最容易"踩过头"的环节。许多团队第一次拿到私有数据就上 LoRA,两周后模型回答风格对、但事实错;或者一上来就全参微调 7B,把预算烧在显存租赁上。本专题不堆理论,只回答一个问题:在某客户的具体场景里,**到底要不要微调、怎么微、微完怎么验**。所有命令均面向 2025—2026 年国产开源主流栈(Qwen2.5/Qwen3 系、LLaMA-Factory、PEFT、TRL),可照抄。

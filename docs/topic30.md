@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十 AI Agent 的评估、测试与红队"
+description: "把一个 RAG 问答系统测好,不等于把一个 Agent 测好。两者之间隔着一条鸿沟,这条鸿沟就是 \"自主性带来的状态爆炸\" 。"
 tags: ["系统测试", "安全合规", "Agent", "可观测性"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic30"
 ---
 
 ## 30.1 为什么 Agent 比单次 LLM 更需要系统化测试

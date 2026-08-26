@@ -1,6 +1,11 @@
 ---
 title: "深度专题三十八 FDE 的客户成功与长期运营"
+description: "在 FDE(前沿部署工程师)的实际工作里,有一个被反复验证的反直觉事实: 项目验收签字的那一天,不是价值的终点,而是价值折损的起点 。一个在 PoC 阶段跑通 95% 准确率…"
 tags: ["客户成功", "MLOps", "ROI", "可观测性", "项目交付"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic38"
 ---
 
 ## 38.1 交付完才是开始:为什么长期运营决定 LTV

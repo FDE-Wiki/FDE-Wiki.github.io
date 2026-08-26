@@ -1,6 +1,11 @@
 ---
 title: "深度专题二 Agent 编排实战:六种拓扑、HITL、状态契约与故障应对"
+description: "专题定位 :Agent 编排是 2026 年 FDE 的核心技能(本书第 8 章),但\"知道有哪些框架\"和\"能在客户现场把多 Agent 系统跑稳\"是两回事。本专题深入编排拓…"
 tags: ["Agent", "可观测性", "成本容量", "应用架构"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic02"
 ---
 
 > **专题定位**:Agent 编排是 2026 年 FDE 的核心技能(本书[第 8 章](/ch08)),但"知道有哪些框架"和"能在客户现场把多 Agent 系统跑稳"是两回事。本专题深入编排拓扑、状态契约、HITL 设计、故障应对的实战细节。

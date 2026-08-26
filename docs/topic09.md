@@ -1,6 +1,11 @@
 ---
 title: "深度专题九 MLOps 与持续交付（LLM 应用的工程化）"
+description: "把一个 GPT-4o 或 Qwen-Max 接进业务，看上去只是\"调一次 API\"，但只要它进了生产链路，就会立刻撞上和传统 ML 流水线完全不同的几条事实："
 tags: ["MLOps", "可观测性", "评估测试", "云原生"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic09"
 ---
 
 ## 9.1 为什么传统 MLOps 框架在 LLM 时代失灵

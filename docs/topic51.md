@@ -1,6 +1,11 @@
 ---
 title: "深度专题五十一 FDE 的财务与商业素养"
+description: "很多人对 FDE 的理解停留在\"会写代码、能驻场、能把 AI 落地\"的层面,这没错,但远远不够。 FDE 的核心定位是\"跨界翻译官\",翻译的两端一边是技 术语 言(模型、AP…"
 tags: ["财务素养", "ROI", "项目交付", "职业发展"]
+head:
+  - - link
+    - rel: canonical
+      href: "https://fde-wiki.github.io/topic51"
 ---
 
 ## 为什么 FDE 必须懂财务与商业
