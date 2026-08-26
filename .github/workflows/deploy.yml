@@ -19,8 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # 提到 job 级：install/split/build 全共享，确保 build 拿到正确 base，
-      # 资源路径才指向 /fde-wiki/assets/ 而非根路径（否则线上资源 404、样式全挂）
-      VITEPRESS_BASE: /fde-wiki/
+      # 本仓库是组织根站点 FDE-Wiki.github.io，站点路径在根（/），
+      # 资源路径应指向 /assets/（若误配为 /fde-wiki/ 则线上资源 404、样式全挂）
+      VITEPRESS_BASE: /
     steps:
       - uses: actions/checkout@v4
         with:
