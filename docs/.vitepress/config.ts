@@ -108,7 +108,8 @@ export default defineConfig({
     returnToTopLabel: '回到顶部',
     darkModeSwitchLabel: '主题',
 
-    nav: [{ text: '首页', link: '/' }, ...nav],
+    // 留言板为手写页面(非 split.mjs 生成),入口固定在此,重跑 pnpm split 不受影响
+    nav: [{ text: '首页', link: '/' }, ...nav, { text: '💬 留言板', link: '/guestbook' }],
 
     sidebar,
 

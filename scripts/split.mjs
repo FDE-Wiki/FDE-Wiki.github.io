@@ -381,6 +381,7 @@ if (topicItems.length) {
 sidebar.push({ text: '🏷 按标签浏览', link: '/tags' });
 sidebar.push({ text: '🏢 公司与案例', link: '/companies' });
 if (appendixLink) sidebar.push({ text: '附录', link: appendixLink });
+sidebar.push({ text: '💬 留言板', link: '/guestbook' }); // 手写页,不参与切片,恒挂最后
 
 // ---------- 导航 ----------
 const shortPart = (t) => (t.split('·')[1] || t).trim();
@@ -403,7 +404,8 @@ for (const it of topicItems) readOrder.push(it.link.slice(1));
 if (appendixLink) readOrder.push('appendix');
 readOrder.push('tags');
 readOrder.push('companies');
-const pageMeta = { '': { part: null, kind: 'home', title: '首页' }, tags: { part: null, kind: 'tags', title: '按标签浏览' }, companies: { part: null, kind: 'companies', title: '公司与案例' } };
+readOrder.push('guestbook'); // 手写页(docs/guestbook.md),split 不生成但纳入阅读顺序/sitemap
+const pageMeta = { '': { part: null, kind: 'home', title: '首页' }, tags: { part: null, kind: 'tags', title: '按标签浏览' }, companies: { part: null, kind: 'companies', title: '公司与案例' }, guestbook: { part: null, kind: 'guestbook', title: '留言板' } };
 for (const [slug, info] of Object.entries(slugMeta)) pageMeta[slug] = { part: info.part || null, kind: info.kind, title: slugTitle[slug] || slug };
 
 // ---------- 写 generated.ts ----------
